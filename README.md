@@ -19,7 +19,7 @@ A Palworld Lua mod that increases the maximum durability of the Plasma Multicutt
 
 Copy `main.lua` and `config.lua` from the repository's `Scripts/` directory into the mod `Scripts/` directory used by your Lua mod loader. Edit `config.lua` if needed, then restart the game or reload the mod.
 
-The Workshop listing is https://steamcommunity.com/sharedfiles/filedetails/?id=3778065447
+Workshop page: https://steamcommunity.com/sharedfiles/filedetails/?id=3778065447
 
 ## Configuration
 
