@@ -48,4 +48,4 @@ The repository contains the Lua scripts directly and has no build step. Keep set
 
 ## License
 
-No license file is included in this repository.
+MIT. See LICENSE.
